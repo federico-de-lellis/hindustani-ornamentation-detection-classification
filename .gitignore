@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+**/paper/
+saraga1.5_hindustani/
+references/
+.venv/
+src/hcm_transcription.egg-info/*
